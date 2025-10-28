@@ -1,0 +1,28 @@
+*{
+    margin:0px;
+    font-family:arial;
+    border:border-box;
+}
+.navbar{
+    height:60px;
+
+    background-color:#0f1111;
+    color:white;
+}
+.navlogo{
+    height:50px;
+    width:100px;
+}
+.logo{
+    background-image:url("amazonlogo.jpg");
+    background-repeat:no-repeat;
+    height:50px;
+    width:100px;
+    background-size:cover;
+}
+.navborder{
+    border:solid 2px transparent;
+}
+.navborder:hover{
+    border:solid 2px white;
+}
